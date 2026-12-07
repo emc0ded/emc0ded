@@ -14,8 +14,11 @@ i'm **emc0ded**, a designer and developer who loves building things that are as 
 
 ## 💼 work
 
+**marketing manager** @ [ midway market + the ridge at midway](https://www.instagram.com/shopmidwaymarket/) *(2026 – 2027)*
+→ managed cross platform digital presence, content creation, and advertising for new boutique market and associated companies.
+
 **social media manager** @ [incognito salon](https://incognitosalonandspa.com) *(2021 – 2026)*
-→ managed digital presence, content creation, and brand design for a local salon
+→ managed digital presence, content creation, and web + brand design for a local salon
 
 ---
 
