@@ -27,6 +27,7 @@ i'm **emc0ded**, a designer and developer who loves building things that are as 
 | project | description |
 |---|---|
 | 🧁 **my bake basket** | a recipe management app for the bakers who have *way* too many saved recipes |
+| 🧁 **pacer** | an app for runners with AI insights and custom route creation |
 | 🌐 **spokane scholars foundation** | redesigned the web presence for a local non-profit |
 
 ---
